@@ -1,0 +1,16 @@
+2026-04-16 21:42:19,052 - INFO - Order request BTCUSDT BUY MARKET
+2026-04-16 21:42:21,097 - INFO - Order response {}
+2026-04-16 21:42:40,664 - INFO - Order request BTCUSDT SELL LIMIT
+2026-04-16 21:42:43,054 - INFO - Order response {}
+2026-04-16 21:54:16,507 - INFO - Order request BTCUSDT BUY MARKET
+2026-04-16 21:54:16,508 - ERROR - API Secret required for private endpoints
+2026-04-16 21:56:42,933 - INFO - Order request BTCUSDT BUY MARKET
+2026-04-16 21:56:42,934 - ERROR - API Secret required for private endpoints
+2026-04-16 21:58:44,953 - INFO - Order request BTCUSDT BUY MARKET
+2026-04-16 21:58:44,955 - ERROR - API Secret required for private endpoints
+2026-04-16 22:03:31,332 - INFO - Order request BTCUSDT BUY MARKET
+2026-04-16 22:03:31,333 - ERROR - API Secret required for private endpoints
+2026-04-16 22:05:15,863 - INFO - Order request BTCUSDT BUY MARKET
+2026-04-16 22:05:15,863 - ERROR - API Secret required for private endpoints
+2026-04-16 22:05:26,304 - INFO - Order request BTCUSDT SELL LIMIT
+2026-04-16 22:05:26,304 - ERROR - API Secret required for private endpoints
